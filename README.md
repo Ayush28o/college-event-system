@@ -166,41 +166,6 @@ Frontend displays data in cards/table
 
 ---
 
-## 📝 Important Viva Questions & Answers
-
-**Q1. What is REST API?**
-> REST API is a way for frontend and backend to communicate using HTTP methods like GET, POST, DELETE. Data is exchanged in JSON format.
-
-**Q2. What is Express.js?**
-> Express.js is a Node.js framework that makes it easy to create a web server and define API routes.
-
-**Q3. What is CORS and why do we need it?**
-> CORS (Cross-Origin Resource Sharing) allows our frontend (file:///) to send requests to our backend (localhost:3000). Without it, the browser blocks such requests.
-
-**Q4. What is the difference between GET and POST?**
-> GET is used to fetch/read data. POST is used to send/create data. DELETE is used to remove data.
-
-**Q5. What is a Foreign Key?**
-> A Foreign Key links two tables. In our project, `event_id` in the `registrations` table links to `id` in the `events` table.
-
-**Q6. What does ON DELETE CASCADE mean?**
-> If an event is deleted, all registrations for that event are automatically deleted too.
-
-**Q7. What is `req.body` in Express?**
-> `req.body` contains the data sent in a POST request. We use `express.json()` middleware to read it.
-
-**Q8. What is `req.params` in Express?**
-> `req.params` contains URL parameters. For `/delete-event/3`, `req.params.id` is `3`.
-
-**Q9. Why do we use `fetch()` in JavaScript?**
-> `fetch()` is a built-in browser function to make HTTP requests to APIs and get data without refreshing the page.
-
-**Q10. What is async/await?**
-> `async/await` makes it easier to handle asynchronous operations like API calls. `await` pauses until the operation finishes.
-
----
-
-## 🚀 Quick Start (Summary)
 
 ```bash
 # 1. Setup database (run SQL file in MySQL)
