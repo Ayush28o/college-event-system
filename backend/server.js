@@ -11,7 +11,7 @@ const cors    = require('cors');      // CORS allows frontend to call our backen
 
 // --- Step 2: Create Express app ---
 const app = express();
-const PORT = 3000;  // Our server will run on port 3000
+const PORT = process.env.PORT || 3000;  // Our server will run on port 3000
 
 // --- Step 3: Middlewares ---
 // These lines run on every request before reaching routes
