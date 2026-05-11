@@ -1,0 +1,317 @@
+/* ============================================
+   College Event Management System
+   style.css - Custom styles (Bootstrap handles the rest)
+   ============================================ */
+
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* --- Global Styles --- */
+* {
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f4ff;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* --- Navbar --- */
+.navbar {
+    background: linear-gradient(135deg, #1a237e, #3949ab) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    padding: 14px 20px;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand span {
+    color: #ffd54f;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: rgba(255,255,255,0.85) !important;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #ffd54f !important;
+}
+
+/* --- Page Header --- */
+.page-header {
+    background: linear-gradient(135deg, #1a237e, #283593);
+    color: white;
+    padding: 50px 20px 40px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin: 0;
+}
+
+/* --- Event Cards --- */
+.event-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    background: white;
+    overflow: hidden;
+    height: 100%;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.14);
+}
+
+.event-card .card-header {
+    background: linear-gradient(135deg, #3949ab, #5c6bc0);
+    color: white;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 14px 18px;
+    border: none;
+}
+
+.event-card .card-body {
+    padding: 18px;
+}
+
+/* --- Event Info Badges --- */
+.event-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+    color: #555;
+}
+
+.meta-item i {
+    color: #3949ab;
+    width: 16px;
+    text-align: center;
+}
+
+.event-description {
+    font-size: 0.9rem;
+    color: #666;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+    margin-bottom: 15px;
+}
+
+/* --- Buttons --- */
+.btn-register {
+    background: linear-gradient(135deg, #3949ab, #5c6bc0);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    width: 100%;
+    transition: all 0.2s;
+}
+
+.btn-register:hover {
+    background: linear-gradient(135deg, #1a237e, #3949ab);
+    color: white;
+    transform: scale(1.02);
+}
+
+.btn-danger-custom {
+    background: linear-gradient(135deg, #c62828, #e53935);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+
+.btn-danger-custom:hover {
+    background: linear-gradient(135deg, #b71c1c, #c62828);
+    color: white;
+}
+
+/* --- Section Title --- */
+.section-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1a237e;
+    border-left: 4px solid #3949ab;
+    padding-left: 12px;
+    margin-bottom: 25px;
+}
+
+/* --- Forms --- */
+.form-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    padding: 28px;
+    margin-bottom: 30px;
+}
+
+.form-control:focus {
+    border-color: #3949ab;
+    box-shadow: 0 0 0 3px rgba(57,73,171,0.15);
+}
+
+.form-label {
+    font-weight: 500;
+    color: #444;
+    font-size: 0.9rem;
+}
+
+/* --- Alert Messages --- */
+.alert-custom {
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: none;
+}
+
+/* --- Admin Table --- */
+.table-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.table th {
+    background-color: #3949ab;
+    color: white;
+    font-weight: 600;
+    font-size: 0.88rem;
+    border: none;
+}
+
+.table td {
+    font-size: 0.88rem;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: #f0f4ff;
+}
+
+/* --- Modal Styles --- */
+.modal-header {
+    background: linear-gradient(135deg, #3949ab, #5c6bc0);
+    color: white;
+    border-radius: 10px 10px 0 0;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+/* --- Stats Cards (Admin) --- */
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    padding: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.stat-card .stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #3949ab;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.stat-card .stat-label {
+    font-size: 0.875rem;
+    color: #777;
+    font-weight: 500;
+}
+
+/* --- Footer --- */
+footer {
+    background: linear-gradient(135deg, #1a237e, #283593);
+    color: rgba(255,255,255,0.8);
+    text-align: center;
+    padding: 18px;
+    margin-top: 60px;
+    font-size: 0.875rem;
+}
+
+/* --- Empty State --- */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #888;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    color: #c5cae9;
+    margin-bottom: 15px;
+}
+
+/* --- Loading Spinner --- */
+.loading-spinner {
+    text-align: center;
+    padding: 40px;
+    color: #3949ab;
+}
+
+/* --- Admin Badge --- */
+.admin-badge {
+    background-color: #ffd54f;
+    color: #1a237e;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* --- Responsive Fixes --- */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 1.6rem;
+    }
+    .form-card {
+        padding: 20px;
+    }
+}
